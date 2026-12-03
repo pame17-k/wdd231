@@ -1,6 +1,7 @@
 /* Graphite #2A2B2A: Main text
-#072AC8, 223FBB: Header, Footer and primary headings 
-#1E96FC: Secondary headings, links and buttons
+#072AC8: primary headings, Secondary headings
+#09218b, 223FBB: Header, Footer
+#1E96FC: links and buttons
 #add7f3: Main background color and content sections
 #FFC600: Call-to-action buttons such as Donate and Adopt
 #FCF300: Hover effects and highlighted elements.
@@ -10,53 +11,343 @@ TYPOGRAPHY:
 2. Roboto: Headings
 */
 
-header, footer {
-    background-color: #223FBB;
-    padding: 1rem;    
+* {
+    box-sizing: border-box;
+}
+/*********************** HEADER *************************/
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    background-color: #09218b;
+    color: white; /*1e2e80  14257a   1d3498  09218b*/
+    padding: 1rem; 
 }
 
-body {
+header img {
+    width: 60px;
+    height: auto;
+    border-radius: 50%;
+}
+
+header h1 {
+    flex: 1;
     margin: 0;
-}
-
-h1 {
-    font-family: roboto, sans-serif;
-    text-align: center;
+    padding-left: 1rem;
+    font-size: 1.4rem;
     color: white;
+    font-family: 'roboto', sans-serif;
 }
 
-.charlie {
-    display: block;
-    max-width: 250px;
-    height: auto;
-    margin: 0 auto;
-}
-
-.apix-card {
-    color: #2A2B2A;
-    font-size: 19px;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    display: block;
-    padding: 1rem;
-    margin: 1rem;
-    border-radius: 10px;
-    background-color: #add7f3;
-    box-shadow: 0 2px 6px rgba(0,0,0,.15);
-    
-}
-
-.apix-card img {
-    max-width: 50%;
-    height: auto;
+/***********************  H2 3 *************************/
+h3 {
+    font-family: 'roboto', sans-serif;
+    color:#2A2B2A;
+    text-align: center;
 }
 
 h2 {
     color: #072AC8;
-    font-family: roboto, sans-serif;
+    font-family: 'roboto', sans-serif;
+    text-align: center;
 }
 
+/*********************** HAMBURGER************************/
+.hamburger {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.hamburger::before {
+    content: "\2630";
+    font-size: 1.5rem;
+}
+
+.hamburger.show::before {
+    content: "\00D7";
+    font-size: 1.5rem;
+}
+
+/*********************** NAVIGATION ************************/
+
+nav {
+    width: 100%;
+}
+
+.navigation {
+    display: none;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navigation.show {
+    display: block;
+}
+
+.navigation li {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navigation a {
+    display: block;
+    padding: .8rem 10px;
+    text-decoration: none; 
+    color: white;
+    border-bottom: 1px solid #000000;
+}
+
+.navigation a.active {
+    background-color: #FFC600;
+    color: #2A2B2A;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    background-color: #FCF300;
+    color:#2A2B2A;
+}
+
+/*********************** BODY ************************/
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    /* background-color: #add7f3; */
+    color: #2A2B2A;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+main {
+    max-width: 100%;
+}
+
+/*********************** HERO SECTION ************************/
+.hero {
+    text-align: center;
+    margin: 1rem;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.hero-content h2 {
+    margin-top: 1rem;
+}
+
+.hero img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+/*********************** BUTTON ************************/
+.btn {
+    display: inline-block;
+    background-color: #FFC600;
+    color: #2A2B2A;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: .5rem;
+}
+
+.btn:hover {
+    background-color: #FCF300;
+}
+
+/*********************** SECTION ************************/
+.about, .featured-pets, .team {
+    background-color: #add7f3;
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 10px;
+    font-size: 1.1rem;
+}
+
+.pet-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+}
+
+.pet-card img{
+    width: 55%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.start {
+    background-color: #add7f3;
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.start a{
+    display:block;
+    width:fit-content;
+    margin: 1rem auto 0;
+}
+
+/*********************** TEAM MEMBERS ************************/
+.team {
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.team-members {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.team-members article {
+    text-align: center;
+}
+
+.team-members img {
+    border-radius: 10px;
+    margin: 0 auto;
+    height: 70%;
+    width: 60%;
+}
+
+/**************************** FOOTER ************************/
+
 footer {
+    background-color: #09218b;
     color: white;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    font-size: 17px;
+    
+    padding: 1rem;
+}
+
+.angeles-info {
+    margin-bottom: 1.5rem;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.3rem;
+    align-items: center;
+}
+
+.social img {
+    width: 28px;
+    height: 28px;
+    
+}
+
+.copyright {
+    text-align: left;
+}
+
+/************** -- ADOPTION -- *****************/
+/* CTA SECTION */
+
+.cta {
+  text-align: center;
+  margin: 2rem 1rem;
+}
+
+/* TÍTULO */
+.cta-title {
+  font-size: 1rem;
+  color: #072AC8;
+  margin: 1rem;
+  font-family: 'roboto', sans-serif;
+}
+
+/* GRID DE TARJETAS */
+.cta-cards {
+  display: grid;
+  grid-template-columns: 1fr; /*repeat(3, 1fr)*/
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* TARJETAS */
+.card {
+  background: #f4f4f4;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* IMÁGENES */
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* TEXTO */
+.card h3 {
+  color: #072AC8;
+  padding: 1rem 1rem 0;
+  font-family: 'roboto',sans-serif;
+}
+
+.card p {
+  padding: 0 1rem 1rem;
+  color: #2A2B2A;
+}
+
+/* BOTÓN */
+.cta-button {
+  display: inline-block;
+  background-color: #FFC600;
+  color: #2A2B2A;
+  padding: .8rem 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.cta-button:hover {
+  background-color: #FCF300;
+}
+
+.trips {
+  display: block;
+  background-color: #add7f3;
+  margin: 1rem;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.trips h1 {
+  position: static; /* elimina el absolute */
+  background-color: transparent; /* evita fondo encima */
+  color: #072AC8;
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.trips p {
+  margin: .5rem auto;
+  padding: 1rem;
 }

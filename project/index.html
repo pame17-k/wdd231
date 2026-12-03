@@ -3,8 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web Site Project</title>
+    <title>Angeles del Cielo Oaxaca | Home</title>
+    <meta name="author" content="Pamela Beltran Trujillo">
+    <meta name="description" content="This name represents an animal rescue organization located in Oaxaca that rescues and rehomes abandoned animals.">
+    
+    <meta property="og:title" content="Angeles del Cielo Oaxaca | Home">
+    <meta property="og:description" content="Welcome to the home page of Angeles del Cielo Oaxaca, your local animal rescue organization.">
+    <meta property="og:url" content="https://pame17-k.github.io/wdd231/project/index.html">
+    <meta property="og:image" content="https://pame17-k.github.io/wdd231/project/images/Icon-Angeles.jpg">
+
     <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/getdates.js" defer></script>
+    <script src="scripts/button.js" defer></script>
+
+    <link rel="icon" href="./project-icon.ico">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,50 +25,107 @@
 </head>
 <body>
     <header>
-        <h1>Site Name: Angeles del Cielo Oaxaca</h1>
-        
-    </header>
-    <main>
-        <section class="apix-card">
-            <img class="charlie" src="images/Icon-Angeles.jpg" alt="Angeles del Cielo" >
-            <p>The name <strong>Angeles del Cielo</strong> was selected because it represents an animal rescue organization dedicated to rescuing, sterilizing and finding loving homes for abandoned and vulnerable animals.</p>
-            <p><strong>Optional domain</strong> angelesdelcielooaxaca.org</p>
-        </section>
-        <section class="apix-card">
-            <h2>Site Purpose</h2>
-            <p>The purpose of this website is to provide information about Angeles del Cielo, including its mission, rescued animals available for adoption, donation options, success stories and contact information.</p>
-        </section>
-        <section class="apix-card">
-            <h2>Scenarios</h2>
-            <p>1. Which animals are currently available for adoption?</p>
-            <p>2. How can I donate to support the rescue organization?</p>
-        </section>
-        <section class="apix-card">
-            <h2>Color Scheme</h2>
+        <img src="images/Icon-Angeles.jpg" alt="Angeles del Cielo">
+        <h1>Angeles del Cielo Oaxaca</h1>
+        <button id="ham-btn" class="hamburger" aria-label="Open navigation menu"></button>
+
+        <nav id="nav-bar" class="navigation">
             <ul>
-                <li><strong>#2A2B2A:</strong> Main text and body content</li>
-                <li><strong>#223FBB: </strong> Header, Footer and primary headings</li>
-                <li><strong>#1E96FC:</strong> Secondary headings, links and buttons </li>
-                <li><strong>#add7f3: </strong> Main background color and content sections</li>
-                <li><strong>#FFC600: </strong> Buttons such as Donate and Adopt</li>
-                <li><strong>#FCF300: </strong> Effects and highlighted elements.</li>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="adoption.html">Adoption</a></li>
+                <li><a href="stories.html">Success Stories</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
             </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <img src="images/group-catsdogs.webp" alt="Group of Cats and Dogs" width="800" height="400">
+                <h2>A second chance changes lives.</h2>
+                <a href="adoption.html" class="btn">Adopt Now!</a>
+            </div>
         </section>
-        <section class="apix-card">
-            <h2>Typography</h2>
-            <p>1. Trebuchet MS, Open Sans: Body text, paragraphs</p>
-            <p>2. Roboto: Headings</p>
+        <section class="about">
+            
+            <p>
+                The name <strong>Angeles del Cielo Oaxaca</strong> represents an animal rescue organization 
+                dedicated to rescuing, sterilizing, and finding loving homes for abandoned animals in Oaxaca.
+            </p>
+            <p>
+                Angeles del Cielo is a space created to help dogs and cats who need a second chance. 
+                Our goal is to promote responsible adoption and provide information so that more animals can find a safe and loving home.
+
+                Here you can meet some of our animals available for adoption, read their stories, and learn how you can help. 
+                Every adoption represents a new opportunity for an animal that deserves to be loved.
+
+                Together we can change a life, one paw print at a time. 🐾❤️
+            </p>
         </section>
-        <section class="apix-card">
-            <h2>Wireframes</h2>
-            <p><strong>Mobile View</strong></p>
-            <img src="images/wireframe-mobile.webp" alt="Mobile View">
-            <p><strong>Desktop View</strong></p>
-            <img src="images/wireframe-desktop.webp" alt="Desktop View">
+        <section class="featured-pets">
+            <h2>Featured Pets</h2>
+            <div class="pet-cards">
+                <article class="pet-card">
+                    <img src="images/quesillo.webp" alt="Cat black and white" loading="lazy" width="300" height="350">
+                    <h3>Quesillo</h3>
+                </article>
+               <article class="pet-card">
+                    <img src="images/sauria.webp" alt="Cat brown and white" loading="lazy" width="300" height="350">
+                    <h3>Sauria</h3>
+                </article>
+            </div>
         </section>
+        <section class="start">
+            <h2>How can you help?</h2>
+            <p>
+                You can help by adopting, sharing information about our animals, or supporting our activities.
+                Your support is crucial to continue our mission of rescuing and rehoming abandoned animals. Every contribution, no matter how small, makes a difference in the lives of these animals.
+            </p>
+            <a class="btn" href="donate.html">Donate Now!</a>
+        </section>
+        <section class="team">
+            <h2>Our Team</h2>
+            <div class="team-members">
+                <article>
+                    <img src="images/person1.webp" alt="Volunteer helping rescued animals" loading="lazy" width="350" height="200">
+                    <h3>Volunteer</h3>
+                </article>
+                <article>
+                    <img src="images/person3.webp" alt="Organization President" loading="lazy" width="350" height="200">
+                    <h3>President</h3>
+                </article>
+                <article>
+                    <img src="images/person2.webp" alt="Animal rescue Advisor" loading="lazy" width="350" height="210">
+                    <h3>Advisor</h3>
+                </article>
+            </div>
+        </section>
+
     </main>
     <footer>
-        <p>WDD 231 | Project Site Plan | Pamela Beltran</p>
+        <div class="angeles-info">
+            <p><strong>Angeles del Cielo Oaxaca</strong></p>
+            <p>123 Main Street</p>
+            <p>Oaxaca, Mexico ZIP</p>
+            <p>info@angelesdelcielo.com</p>
+            <p>(123) 456-7890</p>
+        </div>
+        <div class="social">
+            <a href="https://www.facebook.com/login/" target="_blank"><img src="images/facebook.svg" alt="Facebook"
+                    width="16" height="16"></a>
+            <a href="https://twitter.com/" target="_blank"><img src="images/twitter.svg" alt="Twitter" width="16"
+                    height="16"></a>
+            <a href="https://www.instagram.com/login/" target="_blank"><img src="images/instagram.svg" alt="Instagram"
+                    width="16" height="16"></a>
+        </div>
+        <div class="copyright">
+            <p>Pamela Beltran</p>
+            <p>&copy; <span id="copyrightYear"></span> Angeles del Cielo Oaxaca</p>
+            <p>Last Modified: <span id="lastModified"></span></p>
+        </div>
     </footer>
 </body>
 </html>
