@@ -20,7 +20,7 @@ header {
     flex-wrap: wrap;
     align-items: center;
     background-color: #09218b;
-    color: white; /*1e2e80  14257a   1d3498  09218b*/
+    color: #ffffff; /*1e2e80  14257a   1d3498  09218b*/
     padding: 1rem; 
 }
 
@@ -35,7 +35,7 @@ header h1 {
     margin: 0;
     padding-left: 1rem;
     font-size: 1.4rem;
-    color: white;
+    color: #ffffff;
     font-family: 'roboto', sans-serif;
 }
 
@@ -56,7 +56,7 @@ h2 {
 .hamburger {
     background: none;
     border: none;
-    color: white;
+    color: #ffffff;
     cursor: pointer;
 }
 
@@ -97,7 +97,7 @@ nav {
     display: block;
     padding: .8rem 10px;
     text-decoration: none; 
-    color: white;
+    color: #ffffff;
     border-bottom: 1px solid #000000;
 }
 
@@ -230,7 +230,7 @@ main {
 
 footer {
     background-color: #09218b;
-    color: white;
+    color: #ffffff;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     
     padding: 1rem;
@@ -471,7 +471,7 @@ form.box {
 
 form.box label {
   font-weight: bold;
-  color: var(--accent1-color);
+  color: #2A2B2A;
 }
 
 form.box input[type="text"],
@@ -520,6 +520,6 @@ form.box button[type="submit"]:hover {
 
 /***************** LINK FOOTER ******************/
 .linkf {
-    color:white;
+    color:#ffffff;
     text-decoration: none;
 }
