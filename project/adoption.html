@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="styles/large.css">
     <script src="scripts/getdates.js" defer></script>
     <script src="scripts/button.js" defer></script>
+    <script type="module" src="scripts/adoption.mjs"></script>
 
     <link rel="icon" href="./project-icon.ico">
 
@@ -43,60 +44,22 @@
 
     <main>
         <section class="trips">
-            <h1>Angeles del Cielo Oaxaca</h1>
+            <h2>Angeles del Cielo Oaxaca</h2>
             <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Amet temporibus eligendi itaque provident soluta dicta asperiores odio, quasi voluptatum eos veniam quis assumenda laudantium ratione?</p>
         </section>
 
         <section class="cta">
+            <p id="last-pet"></p>
+            <div id="pet-container" class="cta-cards"></div>
 
-            <div class="cta-cards">
-
-                <div class="card">
-                    <img src="images/mimi.webp" alt="Mimi">
-                    <h3>Mimi</h3>
-                    <p>A sweet and playful cat looking for a forever home.</p>
-                </div>
-
-                <div class="card">
-                    <img src="images/nani.webp" alt="Nani">
-                    <h3>Nani</h3>
-                    <p>A friendly and loyal dog looking for a forever home.</p>
-                </div>
-
-                <div class="card">
-                    <img src="images/sauria.webp" alt="Sauria">
-                    <h3>Sauria</h3>
-                    <p>A curious and energetic cat looking for a forever home.</p>
-                </div>
-
-                <div class="card">
-                    <img src="images/cuchu.webp" alt="Cuchu">
-                    <h3>Cuchu</h3>
-                    <p>A playful and affectionate dog looking for a forever home.</p>
-                </div>
-
-                <div class="card">
-                    <img src="images/lucky.webp" alt="Lucky">
-                    <h3>Lucky</h3>
-                    <p>A friendly and loyal cat looking for a forever home.</p>
-                </div>
-
-                <div class="card">
-                    <img src="images/chary.webp" alt="Chary">
-                    <h3>Chary</h3>
-                    <p>A curious and energetic dog looking for a forever home.</p>
-                </div>
-
-                <div class="card">
-                    <img src="images/quesillo.webp" alt="Quesillo">
-                    <h3>Quesillo</h3>
-                    <p>A fat cat who loves food, looking for a forever home.</p>
-                </div>
-            </div>
-
+            <dialog id="petModal">
+                <button id="closeModal">❌ Close</button>
+                <div id="modalContent"></div>
+            </dialog>
             <a href="contact.html" class="cta-button">
                 Contact Us!
             </a>
+        </section>
     </main>
     <footer>
         <div class="angeles-info">
@@ -117,6 +80,7 @@
         <div class="copyright">
             <p>Pamela Beltran</p>
             <p>&copy; <span id="copyrightYear"></span> Angeles del Cielo Oaxaca</p>
+            <p><a href="attributions.html">Attributions</a></p>
             <p>Last Modified: <span id="lastModified"></span></p>
         </div>
     </footer>

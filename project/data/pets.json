@@ -1,0 +1,107 @@
+[
+    {
+        "name": "Quesillo",
+        "type": "Cat",
+        "age": "7 years",
+        "image": "images/quesillo.webp",
+        "description": "Quesillo is a playful and affectionate cat who loves to chase toys and cuddle with his humans. He has a beautiful coat and is looking for a loving forever home."
+    },
+    {
+        "name": "Sauria",
+        "type": "Cat",
+        "age": "10 years",
+        "image": "images/sauria.webp",
+        "description": "Sauria is a curious and friendly cat who enjoys exploring her surroundings and playing with interactive toys. She is looking for a quiet home where she can be the center of attention."
+    },
+    {
+        "name":"Apix",
+        "type":"Cat",
+        "age":"6 years",
+        "image":"images/apix.webp",
+        "description":"Apix is a gentle and loving cat who enjoys quiet moments and affectionate pets. He is looking for a peaceful home where he can be a beloved family member."
+    },
+    {
+        "name": "Nani",
+        "type": "Dog",
+        "age": "7 years",
+        "image": "images/nani.webp",
+        "description": "Nani is a friendly and energetic dog who loves to play fetch and go for long walks. She is looking for a active family to share adventures with."
+    },
+    {
+        "name": "Mia",
+        "type": "Cat",
+        "age": "7 years",
+        "image": "images/mimi.webp",
+        "description": "Mia is a curious and independent cat who enjoys exploring her surroundings and playing with interactive toys. She is looking for a loving home where she can be the center of attention."
+    },
+    {
+        "name": "Cuchu",
+        "type": "Dog",
+        "age": "3 years",
+        "image": "images/cuchu.webp",
+        "description": "Cuchu is a loyal and friendly dog who loves to play and cuddle with his family. She is looking for a forever home where she can be a beloved pet."
+    },
+    {
+        "name": "Lucky",
+        "type": "Cat",
+        "age": "8 years",
+        "image": "images/lucky.webp",
+        "description": "Lucky is a friendly and affectionate cat who loves to play and cuddle with her humans. She is looking for a loving forever home."
+    },
+    {
+        "name": "Chary",
+        "type": "Dog",
+        "age": "7 years",
+        "image": "images/chary.webp",
+        "description": "Chary is a friendly and energetic dog who loves to play fetch and go for long walks. She is looking for an active family to share adventures with."
+    },
+    {
+        "name": "Wilson",
+        "type": "Cat",
+        "age": "9 years",
+        "image": "images/wilson.webp",
+        "description": "Wilson is a curious and independent cat who enjoys exploring his surroundings and playing with interactive toys. He is looking for a loving home where he can be the center of attention."
+    },
+    {
+        "name": "Bonbon",
+        "type": "Dog",
+        "age": "6 months",
+        "image": "images/bonbon.webp",
+        "description": "Bonbon is a loyal and friendly dog who loves to play and cuddle with his family. He is looking for a forever home where he can be a beloved pet."
+    },
+    {
+        "name": "Mimi",
+        "type": "Cat",
+        "age": "7 years",
+        "image": "images/mimi2.webp",
+        "description": "Mimi is a curious and independent cat who enjoys exploring her surroundings and playing with interactive toys. She is looking for a loving home where she can be the center of attention."
+    },
+    {
+        "name": "Lucca",
+        "type": "Dog",
+        "age": "1 year",
+        "image": "images/lucca.webp",
+        "description": "Lucca is a friendly and energetic dog who loves to play fetch and go for long walks. He is looking for an active family to share adventures with."
+    },
+    {
+        "name": "Vico",
+        "type": "Cat",
+        "age": "2 years",
+        "image": "images/vico.webp",
+        "description": "Vico is a friendly and affectionate cat who loves to play and cuddle with his humans. He is looking for a loving forever home."
+    },
+    {
+        "name": "Copo",
+        "type": "Dog",
+        "age": "3 years",
+        "image": "images/copo.webp",
+        "description": "Copo is a loyal and friendly dog who loves to play and cuddle with his family. He is looking for a forever home where he can be a beloved pet."
+    },
+    {
+        "name": "Mariam",
+        "type": "Dog",
+        "age": "5 years",
+        "image": "images/mariam.webp",
+        "description": "Mariam is a friendly and energetic dog who loves to play fetch and go for long walks. She is looking for a active family to share adventures with."
+    }
+]

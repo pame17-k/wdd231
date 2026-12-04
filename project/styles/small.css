@@ -517,3 +517,9 @@ form.box button[type="submit"]:hover {
 .thankyou-card h2, .thankyou-p{
     text-align: center;
 }
+
+/***************** LINK FOOTER ******************/
+.linkf {
+    color:white;
+    text-decoration: none;
+}
