@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angeles del Cielo Oaxaca | Contact Us</title>
+    <meta name="author" content="Pamela Beltran Trujillo">
+    <meta name="description" content="This name represents an animal rescue organization located in Oaxaca that rescues and rehomes abandoned animals.">
+    
+    <meta property="og:title" content="Angeles del Cielo Oaxaca | Contact Us">
+    <meta property="og:description" content="Get in touch with Angeles del Cielo Oaxaca, your local animal rescue organization.">
+
+    <meta property="og:url" content="https://pame17-k.github.io/wdd231/project/contact.html">
+    <meta property="og:image" content="https://pame17-k.github.io/wdd231/project/images/Icon-Angeles.jpg">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <script src="scripts/getdates.js" defer></script>
+    <script src="scripts/button.js" defer></script>
+
+    <link rel="icon" href="./project-icon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montenegrin+Gothic+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <img src="images/Icon-Angeles.jpg" alt="Angeles del Cielo">
+        <h1>Angeles del Cielo Oaxaca</h1>
+        <button id="ham-btn" class="hamburger" aria-label="Open navigation menu"></button>
+
+        <nav id="nav-bar" class="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="adoption.html">Adoption</a></li>
+                <li><a href="stories.html">Success Stories</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="contact">
+            <h2>Contact Information</h2>
+            <p>Los Lagos</p>
+            <p>Oaxaca, Mexico</p>
+            <p>+1 999 999 9999</p>
+            <p>info@angelesdelcielo.com</p>
+            
+        </div>
+        <section class="middle"> 
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d41495.86403679939!2d-96.71837059304376!3d17.076158141369618!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2smx!4v1785952816651!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>            </div>
+
+            <form method="get" action="thankyou.html" class="box">
+                <div class="quiz-item">
+                    <label for="q1">Name: *</label>
+                    <input type="text" id="q1" name="q1" required>
+                </div>
+                <div class="quiz-item">
+                    <label for="q2">Email: *</label>
+                    <input type="email" id="q2" name="q2" required>
+                </div>
+                <div class="quiz-item">
+                    <p>Message Purpose</p>
+                    <input type="radio" id="inquiry" name="purpose" value="inquiry" required>
+                    <label for="inquiry">General Inquiry</label><br>
+
+                    <input type="radio" id="reservation" name="purpose" value="reservation">
+                    <label for="reservation">Question About Adoption</label><br>
+
+                    <input type="radio" id="suggestion" name="purpose" value="suggestion">
+                    <label for="suggestion">Website Suggestion</label>
+                </div>
+                <div class="quiz-item">
+                    <label for="q4">Message</label>
+                    <textarea id="q4" name="q4"></textarea>
+                </div>
+                <div class="quiz-item">
+                    <label for="q5">Notify me about updates</label>
+                    <input type="checkbox" id="q5" name="q5">
+                </div>
+                <button type="submit"> Get in Touch!</button>
+            </form>
+        </section>
+
+        <section class="team">
+            <h2>Our Team</h2>
+            <div class="team-members">
+                <article>
+                    <img src="images/person1.webp" alt="Volunteer helping rescued animals" loading="lazy" width="350" height="200">
+                    <h3>Volunteer</h3>
+                </article>
+                <article>
+                    <img src="images/person3.webp" alt="Organization President" loading="lazy" width="350" height="200">
+                    <h3>President</h3>
+                </article>
+                <article>
+                    <img src="images/person2.webp" alt="Animal rescue Advisor" loading="lazy" width="350" height="210">
+                    <h3>Advisor</h3>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="angeles-info">
+            <p><strong>Angeles del Cielo Oaxaca</strong></p>
+            <p>123 Main Street</p>
+            <p>Oaxaca, Mexico ZIP</p>
+            <p>info@angelesdelcielo.com</p>
+            <p>(123) 456-7890</p>
+        </div>
+        <div class="social">
+            <a href="https://www.facebook.com/login/" target="_blank"><img src="images/facebook.svg" alt="Facebook"
+                    width="16" height="16"></a>
+            <a href="https://twitter.com/" target="_blank"><img src="images/twitter.svg" alt="Twitter" width="16"
+                    height="16"></a>
+            <a href="https://www.instagram.com/login/" target="_blank"><img src="images/instagram.svg" alt="Instagram"
+                    width="16" height="16"></a>
+        </div>
+        <div class="copyright">
+            <p>Pamela Beltran</p>
+            <p>&copy; <span id="copyrightYear"></span> Angeles del Cielo Oaxaca</p>
+            <p>Last Modified: <span id="lastModified"></span></p>
+        </div>
+    </footer>
+</body>
+</html>
